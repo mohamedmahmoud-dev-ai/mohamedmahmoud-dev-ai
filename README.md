@@ -15,10 +15,13 @@ Welcome to my GitHub! I am currently on an intensive engineering journey to mast
 ---
 
 ### 🛠️ Tech Stack & Tools
-![Python](https://shields.io)
-![Git](https://shields.io)
-![GitHub](https://shields.io)
-![VS Code](https://shields.io)
+
+| Category | Technologies & Tools |
+| :--- | :--- |
+| **Languages** | Python, Markdown |
+| **Version Control** | Git, GitHub |
+| **Development Environment** | Visual Studio Code (VS Code), Jupyter / Google Colab |
+| **AI & Data (In Progress)** | Claude API, MCP, Pandas, NumPy, PyTorch |
 
 ---
 
