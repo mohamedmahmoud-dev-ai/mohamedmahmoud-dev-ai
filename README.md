@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi there, I'm Mohamed Mahmoud 👋
 
-<!--
-**mohamedmahmoud-dev-ai/mohamedmahmoud-dev-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring AI Engineer | Python Developer | Building Agentic & GenAI Systems
 
-Here are some ideas to get you started:
+Welcome to my GitHub! I am currently on an intensive engineering journey to master Artificial Intelligence, Machine Learning, and AI Agent development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 Current Focus & Roadmap
+- 🐍 **Programming & Core:** Python (OOP, File Handling, Clean Code)
+- 🤖 **Generative AI & Agents:** Prompt Engineering, Claude API, MCP (Model Context Protocol), RAG Systems
+- 📊 **Data Science & Math:** Pandas, NumPy, Linear Algebra & Calculus
+- 🧠 **Machine & Deep Learning:** Scikit-Learn, PyTorch, Hugging Face LLMs
+
+---
+
+### 🛠️ Tech Stack & Tools
+![Python](https://shields.io)
+![Git](https://shields.io)
+![GitHub](https://shields.io)
+![VS Code](https://shields.io)
+
+---
+
+### 📫 Connect with Me
+- **Email:** mohamedmahmoud.dev.ai@gmail.com
